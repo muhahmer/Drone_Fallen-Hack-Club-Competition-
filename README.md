@@ -17,7 +17,7 @@ The Reason I made this goes back many years to when I was a young kid (around 6 
 
 ### Design Screenshots
 >Controller PCB
-<img width="619" height="473" alt="image" src="https://github.com/user-attachments/assets/ad3576c3-58c7-44dd-aeb4-49da31300e15" />
+
 
 >Controller CAD
 <img width="1920" height="984" alt="Fallen Drone Project#-2026-11-15 165346" src="https://github.com/user-attachments/assets/46cbaa04-4000-4f6b-97db-727de89d1fcc" />
